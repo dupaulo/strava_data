@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T17:35+00:00",
+ "updated_at": "2026-11-29T17:53+00:00",
  "athlete": {
   "name": "Paulo",
   "tagline": "Corrida, dados e disciplina. Rumo à maratona sub-3.",
@@ -8,14 +8,14 @@
   "photo": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/30463975/18052375/23/large.jpg"
  },
  "totals": {
-  "ytd_km": 3355.1,
-  "ytd_runs": 331,
-  "ytd_hours": 295.3,
-  "all_km": 18896.5,
-  "all_runs": 1792,
-  "all_hours": 1528,
+  "ytd_km": 3371.4,
+  "ytd_runs": 332,
+  "ytd_hours": 296.6,
+  "all_km": 18912.8,
+  "all_runs": 1793,
+  "all_hours": 1529,
   "since": "2018-05-05",
-  "week_km": 37.7
+  "week_km": 54.0
  },
  "prs": [
   {
@@ -129,8 +129,8 @@
   },
   {
    "week": "2026-11-23",
-   "km": 37.7,
-   "runs": 4
+   "km": 54.0,
+   "runs": 5
   }
  ],
  "monthly": [
@@ -180,10 +180,114 @@
   },
   {
    "month": "2026-11",
-   "km": 242.7
+   "km": 259.0
   }
  ],
  "recent": [
+  {
+   "id": 21165325207,
+   "name": "Longão 16 km com 2×3 km em T · Limiar",
+   "date": "2026-11-29T07:29",
+   "km": 16.33,
+   "moving_time": 4697,
+   "pace": 288,
+   "elevation": 214,
+   "hr": 159,
+   "race": false,
+   "polyline": "t_u`Cbu`sGWSEDJHvBx@bD`Av@\\dKpDXPJ?BACIy@QmG}Bo@OkC_AaC}@qAc@k@[E?CFJFvBn@vAj@lGvBtGbCL@AGUI{Bu@a@IsAe@k@YaAYi@Wm@MaAc@qE{A[UGAEFFDv@PxBx@x@TdE|AdAd@zBp@~Aj@f@XJ?AGKEuE{A_C}@o@IeFmBQOoAa@g@[GDFHf@JN@ZHlIvCjBt@pFjBDD@JOA_@QsAc@mBw@wBs@sBy@eFgBy@SMKAKHCb@V|GhC`JzCrA^FH?DIDo@[_ImCiCmA_FaBWSGCIFFJf@HbDfA`JjDdCv@bAd@RAAEGEwE}A_OgFa@WM?BLfANhG~B|@TfFlBdCv@JHCLSCyAu@yAi@{Ag@_C}@c@I{C}@cBs@k@MMIGUFCHBp@\\xAf@jCjAhA`@bAR~ChAjDhADBBNIBgE}AoBm@EGF?jDhAXT|@^|@Vl@l@Rd@AJGCEc@Ue@QQg@WiA[{GyBqCeAaAY_C_Ag@K_@?YL{ErCyA^_ANgA^e@\\aAhAe@\\sAxAoAjAY^aHlGoDnDm@f@QBKK]uAa@eAIKKCmBdA{Bx@wAl@gAVqGlCw@NYN_AXmBZcAH{A`@m@n@[r@q@dC[dB[hAIn@w@nCgA`FaA`EO`@Ir@U|@GJY@wA_@OIGQfAaEf@qCtAyFf@kCXaAZu@d@{BKOuBaA{@e@i@GMKk@y@K_@Cu@FwAC[e@]c@m@}@y@mBq@_@YEQ@W\\qBNm@`@e@XIT?f@P^DjClAtBlAd@Fx@?LGAOFGjBQ`A]~AS`CGJGx@Oh@AnAc@bAi@FBBLEJk@Pk@Ve@`@qA\\]D_@Ag@HiBNuAVmDR_@Fu@AOCQO{@c@OEw@g@eDeBc@ACCH_@F@V^jEpBn@^b@Dh@Gf@Jv@Jv@E|@Mh@Mx@KvAGlCW~@Sb@WbAYf@YHAFPIJc@LwAt@e@Ny@PeDVqAN}@PeAJoBJaAKi@SmBgA}BiASOOEa@ACCD[FCHP\\Z~Al@jCpAh@Dh@ITDJHn@FPFjBUz@SvAUjBKzBUjBy@TGZSH?FTCH]JsAp@",
+   "laps": [
+    {
+     "d": 1000,
+     "t": 318,
+     "hr": 140
+    },
+    {
+     "d": 1000,
+     "t": 313,
+     "hr": 149
+    },
+    {
+     "d": 1000,
+     "t": 310,
+     "hr": 152
+    },
+    {
+     "d": 1000,
+     "t": 313,
+     "hr": 152
+    },
+    {
+     "d": 801,
+     "t": 257,
+     "hr": 152
+    },
+    {
+     "d": 1000,
+     "t": 233,
+     "hr": 168
+    },
+    {
+     "d": 1000,
+     "t": 233,
+     "hr": 173
+    },
+    {
+     "d": 1000,
+     "t": 232,
+     "hr": 174
+    },
+    {
+     "d": 357,
+     "t": 120,
+     "hr": 167
+    },
+    {
+     "d": 1000,
+     "t": 227,
+     "hr": 173
+    },
+    {
+     "d": 1000,
+     "t": 222,
+     "hr": 174
+    },
+    {
+     "d": 1000,
+     "t": 226,
+     "hr": 177
+    },
+    {
+     "d": 363,
+     "t": 120,
+     "hr": 166
+    },
+    {
+     "d": 1000,
+     "t": 326,
+     "hr": 154
+    },
+    {
+     "d": 1000,
+     "t": 325,
+     "hr": 156
+    },
+    {
+     "d": 1000,
+     "t": 336,
+     "hr": 155
+    },
+    {
+     "d": 1000,
+     "t": 326,
+     "hr": 153
+    },
+    {
+     "d": 800,
+     "t": 258,
+     "hr": 156
+    }
+   ]
+  },
   {
    "id": 21140983668,
    "name": "Rodagem 8 km + 5 subidas · Fácil",
@@ -1152,45 +1256,6 @@
      "hr": 167
     }
    ]
-  },
-  {
-   "id": 21007145620,
-   "name": "Rodagem 5 km · Fácil",
-   "date": "2026-11-16T07:23",
-   "km": 5.02,
-   "moving_time": 1633,
-   "pace": 325,
-   "elevation": 25,
-   "hr": 145,
-   "race": false,
-   "polyline": "viu`C|y`sGZHj@VpBn@LHb@Lb@RhBp@l@NBB@BEBA?}@c@g@Oq@[qAa@s@[u@SaBs@uBo@gCcAq@Sa@@e@Pm@^MAUFq@d@iAj@_@NWFMNUL]LmARo@Zk@b@oAnAILsAzAo@f@uBxBi@`@WZo@r@y@n@}@~@q@d@QT{@l@uA|AI@IEYi@Qy@c@}@@MDI\\SnAi@vAg@j@[k@RcCfAi@NsB`Ao@TqB~@_@LoAz@k@VkC`AoAf@QLK?AEJQNK`Bs@^KhAk@pBs@TM`A_@v@c@zAo@bBo@~@[jB}@h@]REBBCHWN_@JcAf@MHaFvBc@Jm@TQNoBx@y@f@[Ls@\\a@J[Na@HeAf@o@D_@NcAPm@VYFe@PYBECHGt@Ut@IvCq@",
-   "laps": [
-    {
-     "d": 1000,
-     "t": 332,
-     "hr": 134
-    },
-    {
-     "d": 1000,
-     "t": 326,
-     "hr": 146
-    },
-    {
-     "d": 1000,
-     "t": 324,
-     "hr": 145
-    },
-    {
-     "d": 1000,
-     "t": 323,
-     "hr": 148
-    },
-    {
-     "d": 1000,
-     "t": 318,
-     "hr": 150
-    }
-   ]
   }
  ],
  "sub3": {
@@ -1203,7 +1268,7 @@
    "seconds": 10091,
    "basis": "Half-Marathon"
   },
-  "avg_week_km_8w": 64.3,
+  "avg_week_km_8w": 66.4,
   "longest_km_8w": 19.5,
   "long_runs_30k_12w": 1
  },
@@ -1252,16 +1317,16 @@
   }
  ],
  "patterns": {
-  "runs": 348,
+  "runs": 349,
   "by_hour": [
    0.0,
    0.0,
    0.0,
    0.0,
    0.0,
-   12.1,
-   37.4,
-   26.7,
+   12.0,
+   37.2,
+   26.9,
    10.9,
    2.0,
    0.6,
@@ -1306,8 +1371,8 @@
     "runs": 53
    },
    {
-    "avg_km": 10.2,
-    "runs": 29
+    "avg_km": 10.4,
+    "runs": 30
    }
   ]
  }
