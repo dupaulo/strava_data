@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T06:57+00:00",
+ "updated_at": "2026-12-03T11:39+00:00",
  "athlete": {
   "name": "Paulo",
   "tagline": "Corrida, dados e disciplina. Rumo à maratona sub-3.",
@@ -8,14 +8,14 @@
   "photo": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/30463975/18052375/23/large.jpg"
  },
  "totals": {
-  "ytd_km": 3382.3,
-  "ytd_runs": 333,
-  "ytd_hours": 297.4,
-  "all_km": 18923.7,
-  "all_runs": 1794,
-  "all_hours": 1530,
+  "ytd_km": 3396.3,
+  "ytd_runs": 335,
+  "ytd_hours": 298.6,
+  "all_km": 18937.7,
+  "all_runs": 1796,
+  "all_hours": 1531,
   "since": "2018-05-05",
-  "week_km": 10.9
+  "week_km": 24.9
  },
  "prs": [
   {
@@ -129,8 +129,8 @@
   },
   {
    "week": "2026-11-30",
-   "km": 10.9,
-   "runs": 1
+   "km": 24.9,
+   "runs": 3
   }
  ],
  "monthly": [
@@ -180,10 +180,143 @@
   },
   {
    "month": "2026-12",
-   "km": 10.9
+   "km": 24.9
   }
  ],
  "recent": [
+  {
+   "id": 21212927229,
+   "name": "Morning Run",
+   "date": "2026-12-03T07:58",
+   "km": 6.03,
+   "moving_time": 1878,
+   "pace": 311,
+   "elevation": 11,
+   "hr": 148,
+   "race": false,
+   "polyline": "xxt`Clx`sGEHFDJCl@c@dB}@`@EN@ZDpAd@xChA^Dt@X|@Pv@ZtGxBHD@FADE@oIwC}@_@gC{@k@U_Bg@w@[WEa@?[JkDrB{At@K@EA\\GbAe@jAu@rBiA`@I^?r@T\\D`Bp@~CdAPHbBf@hAf@tAb@zBbABADACKKCW?yAg@o@Wy@Wm@YsAe@[GoAi@cAYm@Yq@QoCkAK@UJ{@l@uB`Au@d@aBh@m@HGFDDT?b@GbAWjAi@d@]ZMZWfAm@\\K\\Af@Dh@NlHnC~@VxCfAVF\\Pf@TTD`@TJ?@CEGOAc@MmCcAs@SwBw@c@SmA_@eDqAmA_@YOOUI@MFs@f@cAn@}BbAGL@DB@H?HCfBeAZOVSj@[TIf@C|@PlBl@hDpAjBl@b@TbDjALBBCAEEC{@O]MgJgD_AYe@IcAc@",
+   "laps": [
+    {
+     "d": 1000,
+     "t": 329,
+     "hr": 135
+    },
+    {
+     "d": 1000,
+     "t": 311,
+     "hr": 148
+    },
+    {
+     "d": 1000,
+     "t": 304,
+     "hr": 150
+    },
+    {
+     "d": 1000,
+     "t": 318,
+     "hr": 149
+    },
+    {
+     "d": 900,
+     "t": 288,
+     "hr": 146
+    },
+    {
+     "d": 106,
+     "t": 20,
+     "hr": 150
+    },
+    {
+     "d": 163,
+     "t": 60,
+     "hr": 158
+    },
+    {
+     "d": 110,
+     "t": 20,
+     "hr": 158
+    },
+    {
+     "d": 172,
+     "t": 60,
+     "hr": 160
+    },
+    {
+     "d": 108,
+     "t": 20,
+     "hr": 159
+    },
+    {
+     "d": 167,
+     "t": 60,
+     "hr": 161
+    },
+    {
+     "d": 113,
+     "t": 20,
+     "hr": 159
+    },
+    {
+     "d": 174,
+     "t": 60,
+     "hr": 162
+    }
+   ]
+  },
+  {
+   "id": 21200339469,
+   "name": "Rodagem 8 km · Fácil",
+   "date": "2026-12-02T07:29",
+   "km": 8.02,
+   "moving_time": 2563,
+   "pace": 320,
+   "elevation": 22,
+   "hr": 147,
+   "race": false,
+   "polyline": "h`u`Cnu`sGOKOMKCI@s@f@cB~@kAn@a@LCHDFB@LCbDoB|@a@PEd@BrFnBpARXLbAZzAh@t@Z`Bf@l@VTFHDBHCBK?_A_@_@Kq@YkDiAc@SYQyHsCu@UOIOBk@b@WFu@f@k@TcAh@YJCF@DH@\\KrAy@|BqAZCt@Bf@XrA`@lCfAn@Rh@BXF|@`@~@XLFf@JvCbA\\RTRXf@LZ@JEJE?IISi@QWYWWOyCgAiA[mAe@WS{@[e@SmA_@k@WcA[qBw@q@@OFqDvBi@TIF@D@BD?NCj@]JOZWx@c@ZGp@_@^Gb@F\\HdA`@ZBlE|Ad@Dn@N`DlA\\JLFzAd@\\Ph@d@\\n@FVADCBIAa@cAOQ]S}D{A{@W}@]u@UUQUK}@_@_EsAgAc@WQO@IB{@f@MHQX{BzAq@\\EACC?ED?TAJEjAo@b@[XM\\Ux@c@VC^?ZLl@Hl@VtAb@|@\\xBr@XNxBv@dAZfAj@~@TFACE_@C{@Ye@McC_Am@QgAc@gA]gBs@sDoAg@[WDe@\\]NcAn@QNmAh@IF?JD@RGdBiAb@QnAs@PAT@TDj@Rr@FdA\\x@\\v@Rx@^~@VVLx@Zj@Lb@TbDdAd@X\\`@N^BRn@jB@JEFE@IO]sAUu@Uc@c@_@eDkAgAc@eCy@y@]a@E_A_@c@M]W",
+   "laps": [
+    {
+     "d": 1000,
+     "t": 339,
+     "hr": 133
+    },
+    {
+     "d": 1000,
+     "t": 323,
+     "hr": 146
+    },
+    {
+     "d": 1000,
+     "t": 320,
+     "hr": 149
+    },
+    {
+     "d": 1000,
+     "t": 318,
+     "hr": 149
+    },
+    {
+     "d": 1000,
+     "t": 318,
+     "hr": 150
+    },
+    {
+     "d": 1000,
+     "t": 311,
+     "hr": 149
+    },
+    {
+     "d": 1000,
+     "t": 313,
+     "hr": 149
+    },
+    {
+     "d": 1000,
+     "t": 312,
+     "hr": 149
+    }
+   ]
+  },
   {
    "id": 21186705852,
    "name": "3×1600m em T (afiar) · Limiar",
@@ -1013,269 +1146,6 @@
      "hr": 147
     }
    ]
-  },
-  {
-   "id": 21044983919,
-   "name": "Intervalado 4×1200m · VO2máx",
-   "date": "2026-11-19T05:49",
-   "km": 12.47,
-   "moving_time": 3764,
-   "pace": 302,
-   "elevation": 5,
-   "hr": 155,
-   "race": false,
-   "polyline": "nudxBpqjkG`@N`@XT`@X\\Ph@HT?ZNXBZl@zAPfA@ZLb@F`AIjBAzAGn@YrHK~@S~@o@lBEp@@f@Lf@Pb@`@n@bAp@r@ZJJ~BvAnAd@d@F`@@lAMpAa@j@YnAYdAa@f@a@|Au@~D}BnAk@`@Gz@q@hAm@d@M|@a@~@GVDf@^ZNPPJTLp@Cj@EVKZa@d@{@f@eAVa@RiAX}Al@gBtAQZq@j@y@d@gC|Bi@h@[j@SRYb@Md@Cd@@FRLXn@`BtAd@|@VN`@d@Tj@B`@Mz@OZ]XWDoAGu@O]CoA]c@G}OgHSIe@Gm@B{@R_Aj@]b@_DfFSr@Gl@@NJj@JZXf@zAzAV`@JVDb@IdAUf@QRs@`@yCJi@Hq@Xu@x@cBxCKVMv@Gn@v@rFVbCFVVvBHx@KjAQt@MZo@x@[Vc@Xe@Lq@HmADa@He@ZQTKTE`@D`@N`@\\^t@TfGfAhBh@|AbAt@v@f@r@D?AI]g@wAoAgAq@mAe@oIaBQOQ]Gi@Dk@NYNOd@S~BQdA]`@Y~@eAFOCGT]PiA@y@KaAs@wEc@mDMwA@k@X}AXk@^g@l@gAVYnA}@f@QbB?z@MVM\\[Vk@NoAOw@We@qAiAU[OUOo@Cq@B]F]Vk@rAsBBM^k@j@y@n@e@`@Sz@Qt@@l@RpBbAH@@EeCiAq@Q_A@w@Rk@Zw@z@mClEYt@Gh@?n@HXL\\Xb@nBpBP\\Fh@Ex@Sj@UZ_@Zm@NPGAGDAHDv@]TULYD[@}@C_@Wi@i@k@c@[e@m@Yk@Ga@Q[Em@DWRo@pCmEl@y@REb@Wp@W^Gf@A`@HfAb@nOzGzA\\\\Nl@LTAb@F\\Gh@_@Tc@Hc@Gu@GUc@m@uBgBq@s@Ke@]_A@k@J[~AwBrBaBvAyAxDsCf@WbEsApAi@f@k@N_@Dg@Ek@Ke@SU]QY[i@K_AD{Ah@kAn@{@l@s@PyEjCeEtB",
-   "laps": [
-    {
-     "d": 1000,
-     "t": 320,
-     "hr": 152
-    },
-    {
-     "d": 1000,
-     "t": 321,
-     "hr": 153
-    },
-    {
-     "d": 1000,
-     "t": 318,
-     "hr": 152
-    },
-    {
-     "d": 89,
-     "t": 20,
-     "hr": 157
-    },
-    {
-     "d": 170,
-     "t": 60,
-     "hr": 158
-    },
-    {
-     "d": 92,
-     "t": 20,
-     "hr": 156
-    },
-    {
-     "d": 173,
-     "t": 60,
-     "hr": 159
-    },
-    {
-     "d": 86,
-     "t": 20,
-     "hr": 156
-    },
-    {
-     "d": 176,
-     "t": 60,
-     "hr": 160
-    },
-    {
-     "d": 95,
-     "t": 20,
-     "hr": 158
-    },
-    {
-     "d": 176,
-     "t": 60,
-     "hr": 161
-    },
-    {
-     "d": 1000,
-     "t": 210,
-     "hr": 173
-    },
-    {
-     "d": 200,
-     "t": 45,
-     "hr": 176
-    },
-    {
-     "d": 411,
-     "t": 180,
-     "hr": 146
-    },
-    {
-     "d": 1000,
-     "t": 221,
-     "hr": 172
-    },
-    {
-     "d": 200,
-     "t": 43,
-     "hr": 177
-    },
-    {
-     "d": 413,
-     "t": 180,
-     "hr": 150
-    },
-    {
-     "d": 782,
-     "t": 166,
-     "hr": 171
-    },
-    {
-     "d": 382,
-     "t": 180,
-     "hr": 150
-    },
-    {
-     "d": 644,
-     "t": 144,
-     "hr": 166
-    },
-    {
-     "d": 308,
-     "t": 180,
-     "hr": 144
-    },
-    {
-     "d": 1000,
-     "t": 328,
-     "hr": 150
-    },
-    {
-     "d": 1000,
-     "t": 322,
-     "hr": 149
-    },
-    {
-     "d": 1000,
-     "t": 332,
-     "hr": 147
-    },
-    {
-     "d": 77,
-     "t": 24,
-     "hr": 145
-    }
-   ]
-  },
-  {
-   "id": 21020470852,
-   "name": "Cruise intervals 3×1600m · Limiar",
-   "date": "2026-11-17T08:02",
-   "km": 11.28,
-   "moving_time": 3127,
-   "pace": 277,
-   "elevation": 62,
-   "hr": 160,
-   "race": false,
-   "polyline": "f}t`Cnu`sGCFBHD?^Kf@An@P`A\\^F`Bn@`@J|@^r@Rj@TTFdAb@`@J\\P`AXtAj@J??GCC_@IkAa@m@KOIQEuBs@g@OaAc@cA[e@SeC{@w@Ua@QWAc@DMFg@ZE?AC@ETSRMTEn@@t@Zx@Nv@X\\Hz@^vDnA~@b@n@PfBx@pAd@H@BCIIc@Qc@Mi@GmAc@yAe@_Bq@_AYgBs@yAe@g@GkAc@W?WDs@ZWT[RE@ECFIpAa@h@YZ?z@TnA`@b@Rf@Nn@VZDtAd@hAZr@ZpBp@hCbAJ@BCAEy@U_@QI@BHDBhA`@NH\\\\JPTl@DTb@vAFD?Iy@kCSe@IMi@_@{@_@EAIBBHLHdAX\\`@TZf@nBJTLd@X`BR^Z|@Jj@Vn@P\\FHAHE@GGSu@i@mA[gAUuAMm@Sm@g@kBWg@]]mAg@yDqAmBs@g@[wFoBq@YYI[SMAE@ABLJtBn@fBn@j@VdDfArBv@fBj@`@TbA`@L@BA?EKKo@Sm@GcAWyFsBoBm@KIIAQIc@Mk@WiA_@i@I]@UHo@\\m@Ra@VuAp@UF_@L{AXa@DaAZKJQ\\kBtBgAdAe@h@q@l@uA`Bi@f@Y^s@n@cBpA_@d@u@t@gC~BGBOACIKk@Yu@Om@QQW?iChA_@HkAb@IJCLKHmA`@gAb@i@Ni@VmA^m@XcDn@q@RO??CDEnAIr@UtAURKREDEAAu@ZiE~@UHmCf@q@HMDKHSRg@dAOv@q@`CWdAQd@g@fC]fAy@hDWtAQf@sAjGMPM@wA_@UKEM@YRm@P{@Ro@~@{Dh@cCLaALc@h@cCr@eCb@wBPc@X}AFQFEH?NDd@HNHP@RCr@SjAOlBe@vAS\\KvBa@dAc@j@M`@SRCz@Uj@Sl@]p@YJI~@a@pBy@VM~Ao@h@OxAq@xAi@HG?GI?OFsCjAa@RYHqAf@e@VgAb@ULuEjBmAp@g@P]PYHEFD?l@]dBm@`@K",
-   "laps": [
-    {
-     "d": 1000,
-     "t": 315,
-     "hr": 142
-    },
-    {
-     "d": 1000,
-     "t": 301,
-     "hr": 153
-    },
-    {
-     "d": 1000,
-     "t": 295,
-     "hr": 154
-    },
-    {
-     "d": 86,
-     "t": 20,
-     "hr": 155
-    },
-    {
-     "d": 159,
-     "t": 60,
-     "hr": 153
-    },
-    {
-     "d": 90,
-     "t": 20,
-     "hr": 150
-    },
-    {
-     "d": 167,
-     "t": 60,
-     "hr": 154
-    },
-    {
-     "d": 90,
-     "t": 20,
-     "hr": 153
-    },
-    {
-     "d": 177,
-     "t": 60,
-     "hr": 156
-    },
-    {
-     "d": 86,
-     "t": 20,
-     "hr": 153
-    },
-    {
-     "d": 151,
-     "t": 60,
-     "hr": 155
-    },
-    {
-     "d": 1000,
-     "t": 225,
-     "hr": 167
-    },
-    {
-     "d": 600,
-     "t": 136,
-     "hr": 173
-    },
-    {
-     "d": 138,
-     "t": 60,
-     "hr": 160
-    },
-    {
-     "d": 1000,
-     "t": 223,
-     "hr": 170
-    },
-    {
-     "d": 600,
-     "t": 133,
-     "hr": 173
-    },
-    {
-     "d": 168,
-     "t": 60,
-     "hr": 169
-    },
-    {
-     "d": 1000,
-     "t": 221,
-     "hr": 173
-    },
-    {
-     "d": 600,
-     "t": 138,
-     "hr": 176
-    },
-    {
-     "d": 148,
-     "t": 60,
-     "hr": 169
-    },
-    {
-     "d": 1000,
-     "t": 322,
-     "hr": 161
-    },
-    {
-     "d": 1000,
-     "t": 309,
-     "hr": 157
-    }
-   ]
   }
  ],
  "sub3": {
@@ -1288,7 +1158,7 @@
    "seconds": 10091,
    "basis": "Half-Marathon"
   },
-  "avg_week_km_8w": 64.6,
+  "avg_week_km_8w": 65.4,
   "longest_km_8w": 19.5,
   "long_runs_30k_12w": 1
  },
@@ -1337,16 +1207,16 @@
   }
  ],
  "patterns": {
-  "runs": 349,
+  "runs": 350,
   "by_hour": [
    0.0,
    0.0,
    0.0,
    0.0,
    0.0,
-   12.0,
-   37.2,
-   26.9,
+   11.7,
+   37.1,
+   27.4,
    10.9,
    2.0,
    0.6,
@@ -1357,7 +1227,7 @@
    0.0,
    0.3,
    2.3,
-   7.2,
+   7.1,
    0.0,
    0.0,
    0.0,
@@ -1372,15 +1242,15 @@
    },
    {
     "avg_km": 9.8,
-    "runs": 63
+    "runs": 62
    },
    {
     "avg_km": 8.8,
-    "runs": 51
+    "runs": 52
    },
    {
     "avg_km": 8.8,
-    "runs": 55
+    "runs": 56
    },
    {
     "avg_km": 8.7,
