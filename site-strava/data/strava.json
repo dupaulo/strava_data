@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T22:55+00:00",
+ "updated_at": "2026-12-08T21:24+00:00",
  "athlete": {
   "name": "Paulo",
   "tagline": "Corrida, dados e disciplina. Rumo à maratona sub-3.",
@@ -8,14 +8,14 @@
   "photo": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/30463975/18052375/23/large.jpg"
  },
  "totals": {
-  "ytd_km": 3425.9,
-  "ytd_runs": 338,
-  "ytd_hours": 300.9,
-  "all_km": 18967.3,
-  "all_runs": 1799,
-  "all_hours": 1533,
+  "ytd_km": 3434.4,
+  "ytd_runs": 339,
+  "ytd_hours": 301.6,
+  "all_km": 18975.8,
+  "all_runs": 1800,
+  "all_hours": 1534,
   "since": "2018-05-05",
-  "week_km": 0.0
+  "week_km": 8.6
  },
  "prs": [
   {
@@ -129,8 +129,8 @@
   },
   {
    "week": "2026-12-07",
-   "km": 0.0,
-   "runs": 0
+   "km": 8.6,
+   "runs": 1
   }
  ],
  "monthly": [
@@ -180,10 +180,139 @@
   },
   {
    "month": "2026-12",
-   "km": 54.5
+   "km": 63.0
   }
  ],
  "recent": [
+  {
+   "id": 21271168007,
+   "name": "E + 8 strides · Fácil",
+   "date": "2026-12-08T06:46",
+   "km": 8.56,
+   "moving_time": 2671,
+   "pace": 312,
+   "elevation": 10,
+   "hr": 147,
+   "race": false,
+   "polyline": "tau`C|u`sGu@W_@UODu@`@gAt@aBt@UP_@FIF?J@BJ@b@QzBsAz@_@d@WHEf@?v@PN@TLpA\\z@\\h@NbA`@rA`@p@\\h@NTPx@\\^HfA\\VNTDb@^Vd@J^DBDCAO_@u@KKSMoAa@WMi@OqAg@_@MMG}Ae@s@]{Ak@eBi@qAo@_A]MMKEQBYTWJ}@n@eCnAIFAHH@PEnAs@`@Yp@]n@a@^CT@nAb@`@F`AXTDd@Tb@Ld@TlA`@b@RjA\\d@VXFjAb@\\HdAf@JA@CEI{CcAi@UiC{@y@[q@QkBw@cDcA]OOKIE[JuA~@cClAEH?BFDRI^S^Y~@g@|@a@XGZ@p@Pb@Pj@JXPlC|@RLdEzAj@B\\Ht@VVLh@Lf@RBB?FCBC?g@YmDoAWGkAi@_@Im@SyCoA_@KyCgA_@UI?SHuAz@WTmB~@YJGH?DHB^O`BcAb@UZMl@_@ZC|@Fz@VbCz@tBx@z@VTLfBd@h@RZJn@V\\Rf@RTLB?FCAIEAi@EmAa@wCcAUSeAa@QEi@Us@Oo@ScBm@g@Yq@WYIYWK@IDi@`@y@f@q@ZMJQD}@d@YJIJ@HL?^MpCcBx@c@d@OT?~@RjExAb@Fn@Tb@R~@VJFbAZjCbAdAZXN@DADABIA[S_A_@k@QwEgBkBm@iCaAuA_@w@Y_@AUBMDw@`@yA`Aa@?SDMJ?HFDLEjAu@rBiAb@I\\@j@RZD|@XpBv@xAd@bDlAZ@x@\\lBl@r@`@b@`@NX",
+   "laps": [
+    {
+     "d": 1000,
+     "t": 335,
+     "hr": 130
+    },
+    {
+     "d": 1000,
+     "t": 318,
+     "hr": 142
+    },
+    {
+     "d": 1000,
+     "t": 305,
+     "hr": 146
+    },
+    {
+     "d": 1000,
+     "t": 317,
+     "hr": 148
+    },
+    {
+     "d": 1000,
+     "t": 329,
+     "hr": 145
+    },
+    {
+     "d": 1000,
+     "t": 322,
+     "hr": 147
+    },
+    {
+     "d": 300,
+     "t": 97,
+     "hr": 146
+    },
+    {
+     "d": 99,
+     "t": 20,
+     "hr": 150
+    },
+    {
+     "d": 167,
+     "t": 60,
+     "hr": 154
+    },
+    {
+     "d": 106,
+     "t": 20,
+     "hr": 153
+    },
+    {
+     "d": 170,
+     "t": 60,
+     "hr": 156
+    },
+    {
+     "d": 106,
+     "t": 20,
+     "hr": 155
+    },
+    {
+     "d": 173,
+     "t": 60,
+     "hr": 159
+    },
+    {
+     "d": 107,
+     "t": 20,
+     "hr": 156
+    },
+    {
+     "d": 177,
+     "t": 60,
+     "hr": 159
+    },
+    {
+     "d": 108,
+     "t": 20,
+     "hr": 157
+    },
+    {
+     "d": 174,
+     "t": 60,
+     "hr": 162
+    },
+    {
+     "d": 111,
+     "t": 20,
+     "hr": 160
+    },
+    {
+     "d": 171,
+     "t": 60,
+     "hr": 163
+    },
+    {
+     "d": 108,
+     "t": 20,
+     "hr": 161
+    },
+    {
+     "d": 171,
+     "t": 60,
+     "hr": 163
+    },
+    {
+     "d": 110,
+     "t": 20,
+     "hr": 159
+    },
+    {
+     "d": 181,
+     "t": 60,
+     "hr": 161
+    }
+   ]
+  },
   {
    "id": 21247179927,
    "name": "Volta da Pampulha 2026",
@@ -1092,105 +1221,6 @@
      "hr": 156
     }
    ]
-  },
-  {
-   "id": 21082558524,
-   "name": "Longão 16 km · Longão",
-   "date": "2026-11-22T07:04",
-   "km": 16.19,
-   "moving_time": 5248,
-   "pace": 324,
-   "elevation": 47,
-   "hr": 148,
-   "race": false,
-   "polyline": "h_u`Cpt`sGKACHJF`Cv@~B|@fATrDvAZRnC~@nAh@DI_@Oo@S[CsCaAmDsAwBcAwCiAe@KSMKEGHDDj@JbExAv@\\pBn@z@b@t@NlC~@|Al@h@^\\d@Pf@IJE[M[W_@UQ}FuBUGiCaAqB{@gFeBKOG@@FLH`FbBxChA~G`CrAj@H?@GEC{DqAwB{@qDmAi@WoBm@cBo@]SCFFH~CfAr@^p@Tv@Hh@VdBd@nChAtA^bA^HD?DADI?YKaAm@iGwB_Bo@iEyAYMk@OYWI?CBJLd@P`Bf@\\NlBn@VPfBn@jEvAnAh@h@NVNJ?@CGGi@UeA[oEaBk@OaDmAk@OgDmAYQGBBH\\JZ@~An@lAZx@b@zIxCRR`AZb@TDBFECGc@Qs@QaAc@}@WaEuAeCcA_EsAWQK?ABLLpDfAfBv@hA\\~DzAdAXVNfBt@H@HE?CGGoBm@}DyAkCy@wAm@aEuAg@[EFHJhEvAjDrA|@Tf@VxChAx@T|@^PBAIGE}Ac@{HsCcAYqFoBk@]q@VaBbA}BjACJFBNC~EsCPC`@@ZCpOtFrDlAJF@JCBICSOc@O]S_DiA{@a@_@IeKoDUSU?o@XqAz@mB~@GF?DFBRGzD}BXI\\?dAV^DhDlAn@PzBv@bAb@zA`@r@\\|Ah@HJEFMCu@c@]Ig@Y_A]}A]i@W{DyAo@KeDiA{@IO@i@ZKRSR{BnAkAd@gCf@a@Nc@ZcAlAuAfAsBtBg@b@k@n@gC~BqAvAiA|@}@dAiBzAE?IEO]Kc@o@}A@Kt@_@VU~BaA`@K@KCA{@b@iDrAw@`@oAb@kChAMLgAh@{DxAqBbAyAVi@Ri@Ho@PaF|@e@j@]t@sBjICVuBhJiA|Du@jDIHSA}Ac@IEEKDc@z@cDpBeJN_@n@kDVu@^iBRs@AKIGcAe@g@a@oBeAQSQ]Su@C]BgAE]GIs@g@yAmAgBu@SUKi@J{@VsANc@PWXOf@?tA`@jCnA`B`Ah@DzAA~@QhAIdBUb@?p@MrBOh@IbB}@xBu@z@[PQ@YGKICWDk@Z}AhAsBx@",
-   "laps": [
-    {
-     "d": 1000,
-     "t": 323,
-     "hr": 141
-    },
-    {
-     "d": 1000,
-     "t": 311,
-     "hr": 152
-    },
-    {
-     "d": 1000,
-     "t": 321,
-     "hr": 149
-    },
-    {
-     "d": 1000,
-     "t": 321,
-     "hr": 149
-    },
-    {
-     "d": 1000,
-     "t": 320,
-     "hr": 149
-    },
-    {
-     "d": 1000,
-     "t": 321,
-     "hr": 150
-    },
-    {
-     "d": 1000,
-     "t": 321,
-     "hr": 148
-    },
-    {
-     "d": 1000,
-     "t": 319,
-     "hr": 149
-    },
-    {
-     "d": 1000,
-     "t": 324,
-     "hr": 147
-    },
-    {
-     "d": 1000,
-     "t": 326,
-     "hr": 148
-    },
-    {
-     "d": 1000,
-     "t": 325,
-     "hr": 149
-    },
-    {
-     "d": 1000,
-     "t": 324,
-     "hr": 146
-    },
-    {
-     "d": 1000,
-     "t": 322,
-     "hr": 147
-    },
-    {
-     "d": 1000,
-     "t": 325,
-     "hr": 147
-    },
-    {
-     "d": 1000,
-     "t": 326,
-     "hr": 145
-    },
-    {
-     "d": 1000,
-     "t": 334,
-     "hr": 148
-    },
-    {
-     "d": 193,
-     "t": 84,
-     "hr": 146
-    }
-   ]
   }
  ],
  "sub3": {
@@ -1203,7 +1233,7 @@
    "seconds": 10091,
    "basis": "Half-Marathon"
   },
-  "avg_week_km_8w": 65.3,
+  "avg_week_km_8w": 66.3,
   "longest_km_8w": 19.5,
   "long_runs_30k_12w": 0
  },
@@ -1252,15 +1282,15 @@
   }
  ],
  "patterns": {
-  "runs": 351,
+  "runs": 352,
   "by_hour": [
    0.0,
    0.0,
    0.0,
    0.0,
    0.0,
-   11.7,
-   36.8,
+   11.6,
+   36.9,
    27.6,
    11.1,
    2.0,
@@ -1287,7 +1317,7 @@
    },
    {
     "avg_km": 9.8,
-    "runs": 62
+    "runs": 63
    },
    {
     "avg_km": 8.8,
