@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T06:42+00:00",
+ "updated_at": "2026-12-16T04:21+00:00",
  "athlete": {
   "name": "Paulo",
   "tagline": "Corrida, dados e disciplina. Rumo à maratona sub-3.",
@@ -8,14 +8,14 @@
   "photo": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/30463975/18052375/23/large.jpg"
  },
  "totals": {
-  "ytd_km": 3482.1,
-  "ytd_runs": 343,
-  "ytd_hours": 305.8,
-  "all_km": 19023.5,
-  "all_runs": 1804,
-  "all_hours": 1538,
+  "ytd_km": 3494.6,
+  "ytd_runs": 344,
+  "ytd_hours": 307.0,
+  "all_km": 19036.0,
+  "all_runs": 1805,
+  "all_hours": 1539,
   "since": "2018-05-05",
-  "week_km": 0.0
+  "week_km": 12.5
  },
  "prs": [
   {
@@ -129,8 +129,8 @@
   },
   {
    "week": "2026-12-14",
-   "km": 0.0,
-   "runs": 0
+   "km": 12.5,
+   "runs": 1
   }
  ],
  "monthly": [
@@ -180,10 +180,159 @@
   },
   {
    "month": "2026-12",
-   "km": 110.7
+   "km": 123.2
   }
  ],
  "recent": [
+  {
+   "id": 21352325919,
+   "name": "E + 8 strides · Fácil",
+   "date": "2026-12-15T06:47",
+   "km": 12.53,
+   "moving_time": 4017,
+   "pace": 321,
+   "elevation": 21,
+   "hr": 146,
+   "race": false,
+   "polyline": "t`u`C~u`sGe@Me@@OBaFxCIDGABEVGx@e@jCaB`@Mf@@^J`@B`A`@dDhAf@TrA`@fBr@nC~@jAd@DEAGa@EoA_@_Aa@iC{@SM_@KwAk@m@MmAc@q@Y_Am@k@WE?SFOAOFm@b@i@PmBdAm@XODC@AJN@RI~ByA`@Od@YVK\\EZBb@J`A`@jC|@^FlBp@XFnFpB\\Pj@NLHH??ICC}@[k@GcAa@_@KQKgBm@c@SqA_@sDqAy@]aA[y@AsAz@iAl@o@\\_@JKL@DHBTGx@i@TI|@q@hAk@REl@Bn@NzBz@h@Hb@PfFfB~An@l@Pr@Z|@XVNRTTf@FVFHD??ICK]s@QUMGoC}@kBs@cAY{@a@sAc@c@U}@_@kDkAWMWOEA[J{BxAmAh@[R_@LGJ@@FFXItBsAvAu@`@Q\\AZFbEpAtAl@`Bh@d@FRJdA\\fBl@t@\\n@PLJJ?@CGGiA]w@Yy@UoBu@mBm@cBs@cFgB[UQ@IFOL{BrAs@f@s@VSDGDCFmAb@t@Ml@O|FcDd@CtA`@RBLDvAj@h@NRJt@TfAb@dBh@h@Vz@VvAl@v@Td@XPRLXNf@DD?O[s@QWa@YkAe@uC_AgAc@yI{CiBs@w@H_@VeAf@e@Z{At@UFCD?HL@ZM|BwAtAu@NEZCZB|@XVB|@^fAZrBv@~Bt@hG`CVNXVVf@DVBBF?Me@Yg@u@g@s@Wq@MoE_B_AYm@Wc@M[U]OwDqA_@OOOKE[LqCbBm@Vw@d@q@NAFN?p@UTCpCaB|@c@n@GP@r@RvCfAlAXhDjAXNzAd@lDrATNZ`@Xh@?JGDCCe@_A[[UO{I_D_Bm@m@QuEaBi@OS?MDkElCu@ZTKxBuA`B{@PGf@EV@jA`@RJlBt@hEvAjBr@z@VxChAXP\\j@J^N`@^vADHB??G}@mCSe@]]i@Yg@Sk@Ie@Su@Uc@WuCiAyAc@sFoBUKMQIEKByA~@",
+   "laps": [
+    {
+     "d": 1000,
+     "t": 331,
+     "hr": 134
+    },
+    {
+     "d": 1000,
+     "t": 325,
+     "hr": 146
+    },
+    {
+     "d": 1000,
+     "t": 324,
+     "hr": 145
+    },
+    {
+     "d": 1000,
+     "t": 321,
+     "hr": 148
+    },
+    {
+     "d": 1000,
+     "t": 322,
+     "hr": 147
+    },
+    {
+     "d": 1000,
+     "t": 323,
+     "hr": 145
+    },
+    {
+     "d": 1000,
+     "t": 332,
+     "hr": 140
+    },
+    {
+     "d": 1000,
+     "t": 322,
+     "hr": 147
+    },
+    {
+     "d": 1000,
+     "t": 324,
+     "hr": 147
+    },
+    {
+     "d": 1000,
+     "t": 351,
+     "hr": 142
+    },
+    {
+     "d": 300,
+     "t": 99,
+     "hr": 145
+    },
+    {
+     "d": 95,
+     "t": 20,
+     "hr": 150
+    },
+    {
+     "d": 168,
+     "t": 60,
+     "hr": 146
+    },
+    {
+     "d": 104,
+     "t": 20,
+     "hr": 135
+    },
+    {
+     "d": 165,
+     "t": 60,
+     "hr": 148
+    },
+    {
+     "d": 106,
+     "t": 20,
+     "hr": 149
+    },
+    {
+     "d": 165,
+     "t": 60,
+     "hr": 155
+    },
+    {
+     "d": 107,
+     "t": 20,
+     "hr": 155
+    },
+    {
+     "d": 166,
+     "t": 60,
+     "hr": 159
+    },
+    {
+     "d": 108,
+     "t": 20,
+     "hr": 156
+    },
+    {
+     "d": 182,
+     "t": 60,
+     "hr": 161
+    },
+    {
+     "d": 107,
+     "t": 20,
+     "hr": 160
+    },
+    {
+     "d": 169,
+     "t": 60,
+     "hr": 161
+    },
+    {
+     "d": 111,
+     "t": 20,
+     "hr": 158
+    },
+    {
+     "d": 183,
+     "t": 60,
+     "hr": 162
+    },
+    {
+     "d": 109,
+     "t": 20,
+     "hr": 160
+    },
+    {
+     "d": 175,
+     "t": 60,
+     "hr": 161
+    }
+   ]
+  },
   {
    "id": 21330845666,
    "name": "Longão 17 km · Longão",
@@ -1137,110 +1286,6 @@
      "hr": 145
     }
    ]
-  },
-  {
-   "id": 21165325207,
-   "name": "Longão 16 km com 2×3 km em T · Limiar",
-   "date": "2026-11-29T07:29",
-   "km": 16.33,
-   "moving_time": 4697,
-   "pace": 288,
-   "elevation": 214,
-   "hr": 159,
-   "race": false,
-   "polyline": "t_u`Cbu`sGWSEDJHvBx@bD`Av@\\dKpDXPJ?BACIy@QmG}Bo@OkC_AaC}@qAc@k@[E?CFJFvBn@vAj@lGvBtGbCL@AGUI{Bu@a@IsAe@k@YaAYi@Wm@MaAc@qE{A[UGAEFFDv@PxBx@x@TdE|AdAd@zBp@~Aj@f@XJ?AGKEuE{A_C}@o@IeFmBQOoAa@g@[GDFHf@JN@ZHlIvCjBt@pFjBDD@JOA_@QsAc@mBw@wBs@sBy@eFgBy@SMKAKHCb@V|GhC`JzCrA^FH?DIDo@[_ImCiCmA_FaBWSGCIFFJf@HbDfA`JjDdCv@bAd@RAAEGEwE}A_OgFa@WM?BLfANhG~B|@TfFlBdCv@JHCLSCyAu@yAi@{Ag@_C}@c@I{C}@cBs@k@MMIGUFCHBp@\\xAf@jCjAhA`@bAR~ChAjDhADBBNIBgE}AoBm@EGF?jDhAXT|@^|@Vl@l@Rd@AJGCEc@Ue@QQg@WiA[{GyBqCeAaAY_C_Ag@K_@?YL{ErCyA^_ANgA^e@\\aAhAe@\\sAxAoAjAY^aHlGoDnDm@f@QBKK]uAa@eAIKKCmBdA{Bx@wAl@gAVqGlCw@NYN_AXmBZcAH{A`@m@n@[r@q@dC[dB[hAIn@w@nCgA`FaA`EO`@Ir@U|@GJY@wA_@OIGQfAaEf@qCtAyFf@kCXaAZu@d@{BKOuBaA{@e@i@GMKk@y@K_@Cu@FwAC[e@]c@m@}@y@mBq@_@YEQ@W\\qBNm@`@e@XIT?f@P^DjClAtBlAd@Fx@?LGAOFGjBQ`A]~AS`CGJGx@Oh@AnAc@bAi@FBBLEJk@Pk@Ve@`@qA\\]D_@Ag@HiBNuAVmDR_@Fu@AOCQO{@c@OEw@g@eDeBc@ACCH_@F@V^jEpBn@^b@Dh@Gf@Jv@Jv@E|@Mh@Mx@KvAGlCW~@Sb@WbAYf@YHAFPIJc@LwAt@e@Ny@PeDVqAN}@PeAJoBJaAKi@SmBgA}BiASOOEa@ACCD[FCHP\\Z~Al@jCpAh@Dh@ITDJHn@FPFjBUz@SvAUjBKzBUjBy@TGZSH?FTCH]JsAp@",
-   "laps": [
-    {
-     "d": 1000,
-     "t": 318,
-     "hr": 140
-    },
-    {
-     "d": 1000,
-     "t": 313,
-     "hr": 149
-    },
-    {
-     "d": 1000,
-     "t": 310,
-     "hr": 152
-    },
-    {
-     "d": 1000,
-     "t": 313,
-     "hr": 152
-    },
-    {
-     "d": 801,
-     "t": 257,
-     "hr": 152
-    },
-    {
-     "d": 1000,
-     "t": 233,
-     "hr": 168
-    },
-    {
-     "d": 1000,
-     "t": 233,
-     "hr": 173
-    },
-    {
-     "d": 1000,
-     "t": 232,
-     "hr": 174
-    },
-    {
-     "d": 357,
-     "t": 120,
-     "hr": 167
-    },
-    {
-     "d": 1000,
-     "t": 227,
-     "hr": 173
-    },
-    {
-     "d": 1000,
-     "t": 222,
-     "hr": 174
-    },
-    {
-     "d": 1000,
-     "t": 226,
-     "hr": 177
-    },
-    {
-     "d": 363,
-     "t": 120,
-     "hr": 166
-    },
-    {
-     "d": 1000,
-     "t": 326,
-     "hr": 154
-    },
-    {
-     "d": 1000,
-     "t": 325,
-     "hr": 156
-    },
-    {
-     "d": 1000,
-     "t": 336,
-     "hr": 155
-    },
-    {
-     "d": 1000,
-     "t": 326,
-     "hr": 153
-    },
-    {
-     "d": 800,
-     "t": 258,
-     "hr": 156
-    }
-   ]
   }
  ],
  "sub3": {
@@ -1309,8 +1354,8 @@
    0.0,
    0.0,
    0.0,
-   11.0,
-   37.1,
+   10.8,
+   37.4,
    28.0,
    11.0,
    2.0,
@@ -1332,12 +1377,12 @@
   "peak_hour": 6,
   "by_weekday": [
    {
-    "avg_km": 9.0,
-    "runs": 58
+    "avg_km": 8.9,
+    "runs": 57
    },
    {
-    "avg_km": 9.7,
-    "runs": 62
+    "avg_km": 9.8,
+    "runs": 63
    },
    {
     "avg_km": 8.8,
