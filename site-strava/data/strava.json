@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T15:47+00:00",
+ "updated_at": "2026-12-19T14:59+00:00",
  "athlete": {
   "name": "Paulo",
   "tagline": "Corrida, dados e disciplina. Rumo à maratona sub-3.",
@@ -8,14 +8,14 @@
   "photo": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/30463975/18052375/23/large.jpg"
  },
  "totals": {
-  "ytd_km": 3531.3,
-  "ytd_runs": 347,
-  "ytd_hours": 310.2,
-  "all_km": 19072.7,
-  "all_runs": 1808,
-  "all_hours": 1543,
+  "ytd_km": 3543.3,
+  "ytd_runs": 348,
+  "ytd_hours": 311.3,
+  "all_km": 19084.7,
+  "all_runs": 1809,
+  "all_hours": 1544,
   "since": "2018-05-05",
-  "week_km": 49.2
+  "week_km": 61.2
  },
  "prs": [
   {
@@ -129,8 +129,8 @@
   },
   {
    "week": "2026-12-14",
-   "km": 49.2,
-   "runs": 4
+   "km": 61.2,
+   "runs": 5
   }
  ],
  "monthly": [
@@ -180,10 +180,84 @@
   },
   {
    "month": "2026-12",
-   "km": 159.9
+   "km": 171.9
   }
  ],
  "recent": [
+  {
+   "id": 21397602180,
+   "name": "Rodagem 12 km · Fácil",
+   "date": "2026-12-19T07:34",
+   "km": 12.01,
+   "moving_time": 3898,
+   "pace": 325,
+   "elevation": 12,
+   "hr": 147,
+   "race": false,
+   "polyline": "bku`Clz`sGi@UgA]u@[aBi@gBq@SQC@CBHJlA^d@RtBr@jE`B^H`HhCJ@?EAEIC_H{Bo@WQE_@QgE_BwC_AQOKABJb@Fd@Nx@\\xBr@hBr@jBl@rAh@nCz@h@T^LJD@D?DC@_@QqC_As@[o@QiCaAi@UuCaAw@[c@QeAWIGAKCCCDRL`@JnAb@vFtBpBn@vAj@zAf@~An@B@HACIUKgBg@_@OSEgA_@aAc@UCc@Kg@U]IsDsAaAg@m@QYUK??HJFjA\\VDb@LrDrAzC`A^Rf@NxBz@|Ad@FFCHI@m@Y}Ae@m@Wi@Os@Y_@UoBu@k@[aGsBIEQOICCB@HB@|Bt@rBx@|Bj@XNjC|@~@`@`Ct@LHTDFF@D?BEBI?q@[u@a@oDmAcAg@oC}@u@]eA_@kBm@OGKMI??DDBp@NtCfAdCx@tAh@d@Lb@Vn@VxCbA`Ad@HA?CGEuAc@}B{@{@WoCeAgA]aFiBUEYWC?ID@HB@ZFXHtEbBp@Jb@LjDrAd@Jj@Vv@TbAb@j@LBB?JE@KASMq@YcHaCcCgAgFgBWQKC@HB@hA`@rAb@t@ZhCz@fAb@v@Tt@ZdBj@~B~@D@DAACEC[EYGs@Y]ScE{AqBm@{@_@gBo@kA]y@]IKGEKB?BFDV@XFdAb@TFbBn@NBrAb@rBv@jBl@^XfDnATNV\\LRNd@@DDA@AAGUi@OYUQqCcA{@Ua@ScBk@yAm@KAoCaAcA_@y@c@_@K_@QKIEAABBHHBTDj@VjA^RJvE~Al@VfA\\l@Xp@PzAh@fAf@D?BCACEEkBi@}HsCg@AOEk@]qAe@}@e@WK_@IOIQOKA@HDDp@PlE~Ad@Jd@XlDjAh@VfBh@rAd@RJPB?CGEqBk@{Ak@eA]mAg@g@I_A[mAe@eA[_@QQOuAe@QOKCAB?DDDVDlA`@bA`@^J",
+   "laps": [
+    {
+     "d": 1000,
+     "t": 329,
+     "hr": 134
+    },
+    {
+     "d": 1000,
+     "t": 324,
+     "hr": 146
+    },
+    {
+     "d": 1000,
+     "t": 319,
+     "hr": 146
+    },
+    {
+     "d": 1000,
+     "t": 326,
+     "hr": 146
+    },
+    {
+     "d": 1000,
+     "t": 327,
+     "hr": 148
+    },
+    {
+     "d": 1000,
+     "t": 328,
+     "hr": 149
+    },
+    {
+     "d": 1000,
+     "t": 325,
+     "hr": 147
+    },
+    {
+     "d": 1000,
+     "t": 325,
+     "hr": 148
+    },
+    {
+     "d": 1000,
+     "t": 325,
+     "hr": 148
+    },
+    {
+     "d": 1000,
+     "t": 323,
+     "hr": 148
+    },
+    {
+     "d": 1000,
+     "t": 321,
+     "hr": 150
+    },
+    {
+     "d": 1000,
+     "t": 321,
+     "hr": 151
+    }
+   ]
+  },
   {
    "id": 21387060333,
    "name": "Rodagem 12 km · Fácil",
@@ -1317,50 +1391,6 @@
      "hr": 160
     }
    ]
-  },
-  {
-   "id": 21224885772,
-   "name": "Rodagem leve 6 km · Fácil",
-   "date": "2026-12-04T08:19",
-   "km": 6.01,
-   "moving_time": 1917,
-   "pace": 319,
-   "elevation": 22,
-   "hr": 146,
-   "race": false,
-   "polyline": "nju`Cfz`sGUG_GyBy@WMIQSKBiBjAq@^ONsAj@m@TYHq@HCBAJFBPAtA]pF{CZIRATBh@NvChAf@NZDpA`@|DxAzDtAZN\\XPVNl@HD?KQc@Wc@QMgCy@q@[eAa@[IwAg@{@_@iAW{@W}DwAUEOCUDYJ_Ad@qBnAg@JSJ[DIF@Bb@GVIb@Yd@WlAs@XMn@a@`@GP?~@ThAf@hBl@r@NxAh@ZFrI`DRJ\\\\X|@B@DCYq@Q[WQmKqDe@QuBm@sDuAq@OWBe@PmAn@eBhAo@Zw@Ts@LI?ACBAn@IrA_@dCyAz@c@l@Wf@Gr@L|@`@jC|@\\DRF~@\\`AZlAf@|FpBPNVZHNRl@B@BE?EWe@]g@IEyBu@s@[{@[a@Gg@MqBw@oAa@UUUMw@S[OeA[cBs@K?c@Va@h@",
-   "laps": [
-    {
-     "d": 1000,
-     "t": 336,
-     "hr": 130
-    },
-    {
-     "d": 1000,
-     "t": 326,
-     "hr": 146
-    },
-    {
-     "d": 1000,
-     "t": 316,
-     "hr": 149
-    },
-    {
-     "d": 1000,
-     "t": 311,
-     "hr": 151
-    },
-    {
-     "d": 1000,
-     "t": 315,
-     "hr": 150
-    },
-    {
-     "d": 1000,
-     "t": 306,
-     "hr": 152
-    }
-   ]
   }
  ],
  "sub3": {
@@ -1429,9 +1459,9 @@
    0.0,
    0.0,
    0.0,
-   10.4,
+   10.1,
    37.5,
-   28.5,
+   28.7,
    11.0,
    2.0,
    0.6,
@@ -1465,15 +1495,15 @@
    },
    {
     "avg_km": 8.8,
-    "runs": 57
+    "runs": 56
    },
    {
     "avg_km": 8.7,
     "runs": 41
    },
    {
-    "avg_km": 15.7,
-    "runs": 53
+    "avg_km": 15.6,
+    "runs": 54
    },
    {
     "avg_km": 10.9,
