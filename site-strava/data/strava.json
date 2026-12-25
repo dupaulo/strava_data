@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:31+00:00",
+ "updated_at": "2026-12-25T16:37+00:00",
  "athlete": {
   "name": "Paulo",
   "tagline": "Corrida, dados e disciplina. Rumo à maratona sub-3.",
@@ -1423,7 +1423,7 @@
    "seconds": 10091,
    "basis": "Half-Marathon"
   },
-  "avg_week_km_8w": 64.9,
+  "avg_week_km_8w": 63.6,
   "longest_km_8w": 19.5,
   "long_runs_30k_12w": 0
  },
